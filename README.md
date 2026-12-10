@@ -78,6 +78,8 @@ The interactive Power BI dashboard provides insights into:
 
 **Dashboard Preview:**
 
+![HR Employee Attrition Dashboard](HR_Employee_Attrition_Dashboard.png)
+
 
 
 ## 📁 Project Files
